@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1099,
+  "structure": "umbrella",
+  "slug": "searchengineoptimisationbrisbane-106",
+  "project": "seo-services-brisbane-glossary-bf558469c1b6d9a0921173abf9cacc41",
+  "parent_t1_ref": "searchengineoptimisationbrisbane-152",
+  "node_role": "feeder",
+  "money_target": "searchengineoptimisationbrisbane.com.au",
+  "primary_kw": "seo services brisbane glossary",
+  "intended_url": "https://sitesau.github.io/searchengineoptimisationbrisbane-106/",
+  "tier": "T2",
+  "writeback_nonce": "9abfd07ea6968de2",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/seo-services-brisbane-budget-tips-df8b5e2ebc2e30050cd81e2c7fc9b/",
+      "anchor": "https://aumedia.neocities.org/seo-services-brisbane-budget-tips-df8b5e2ebc2e30050cd81e2c7fc9b/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
